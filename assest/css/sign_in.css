@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+  color: white;
+}
+
+.box {
+  background: #222;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+}
+
+.box h2 {
+  margin-bottom: 20px;
+}
+
+.box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  background: red;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.box button:hover {
+  background: darkred;
+}
+
+.box p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.box a {
+  color: red;
+  text-decoration: none;
+}
+.divider {
+    margin: 20px 0;
+    position: relative;
+    text-align: center;
+    }
+
+    .divider::before {
+    content: "";
+    height: 1px;
+    background: #ccc;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    }
+
+    .divider span {
+    background: white;
+    padding: 0 10px;
+    position: relative;
+    z-index: 1;
+    font-size: 14px;
+    color: #777;
+    }
+
+    .google-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    }
+
+    .google-btn:hover {
+    background: #f5f5f5;
+    }
+
+    .google-btn img {
+    width: 20px;
+    }
+

@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.header-container {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("https://arabic.arabianbusiness.com/cloud/2022/09/09/68YXuyu2-netflix-1200x675.jpg") no-repeat center/cover;
+}
+
+
+.header {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+
+.header-logo img {
+    height: 50px;
+    width: auto;
+    padding-top: 10px;
+}
+
+
+button,
+.btn {
+    border-radius: 5px;
+    padding: 8px 20px;
+    color: white;
+    background-color: red;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    justify-content: space-between;
+}
+
+
+.content {
+    text-align: center;
+    max-width: 600px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.content h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+
+.Join-button {
+    border-radius: 5px;
+    padding: 15px 30px;
+    color: white;
+    background-color: red;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: black;
+    padding: 15px;
+    font-size: 14px;
+}

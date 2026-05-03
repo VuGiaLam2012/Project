@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #141414;
+    color: white;
+}
+
+.header {
+    background: black;
+    padding: 20px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo img {
+    height: 60px;
+}
+
+.header-text {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.button {
+    padding: 8px 16px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.movie-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie-card h3 {
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    background: #111;
+    margin: 0;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-name {
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    background: #111;
+}
+
+.search-box {
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    font-size: 16px;
+}
+
+.search-box .search-btn {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ff6347;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}

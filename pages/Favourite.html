@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Favourite Movies</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #141414;
+            color: white;
+        }
+
+        .header-container {
+            min-height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://arabic.arabianbusiness.com/cloud/2022/09/09/68YXuyu2-netflix-1200x675.jpg") no-repeat center/cover;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+        }
+
+        .header-logo img {
+            height: 50px;
+        }
+
+        .btn {
+            background: red;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .header-text {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .search-box {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            width: 300px;
+            padding: 10px;
+            border: none;
+        }
+
+        .search-box button {
+            padding: 10px 20px;
+            background: red;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .movie-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .movie-card {
+            background: #222;
+            transition: 0.3s;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .movie-card:hover {
+            transform: scale(1.05);
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .movie-card h3 {
+            text-align: center;
+            padding: 10px;
+            margin: 0;
+        }
+
+        .add-btn {
+            width: 100%;
+            padding: 10px;
+            background: red;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header-container">
+    <div class="header">
+        <div class="header-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg">
+        </div>
+        <a href="movie-list.html" class="btn">Home</a>
+    </div>
+
+    <div class="header-text">Favourite Movies</div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search movies...">
+        <button onclick="searchMovie()">Search</button>
+    </div>
+</div>
+
+<div class="movie-list" id="movieList"></div>
+
+<footer>© Netflix Clone</footer>
+
+<script>
+const favouriteMovies = [
+    { id: "1", title: "Avengers", poster: "https://via.placeholder.com/300x400" },
+    { id: "2", title: "Spider-Man", poster: "https://via.placeholder.com/300x400" },
+    { id: "3", title: "Batman", poster: "https://via.placeholder.com/300x400" }
+];
+
+const movieList = document.getElementById("movieList");
+
+function renderMovies(movies) {
+    movieList.innerHTML = "";
+
+    movies.forEach(movie => {
+        const div = document.createElement("div");
+        div.className = "movie-card";
+
+        div.innerHTML = `
+            <img src="${movie.poster}">
+            <h3>${movie.title}</h3>
+            <button class="add-btn" onclick="addToCart('${movie.id}')">
+                Add to Cart
+            </button>
+        `;
+
+        movieList.appendChild(div);
+    });
+}
+
+function searchMovie() {
+    const keyword = document.getElementById("searchInput").value.toLowerCase();
+
+    const filtered = favouriteMovies.filter(m =>
+        m.title.toLowerCase().includes(keyword)
+    );
+
+    renderMovies(filtered);
+}
+
+function addToCart(id) {
+    alert("Đã thêm sản phẩm ID: " + id);
+}
+
+renderMovies(favouriteMovies);
+</script>
+
+</body>
+</html>

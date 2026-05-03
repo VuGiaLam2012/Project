@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assest/css/movie-list.css" />
+    <title>Movie List</title>
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="header-logo">
+            <img src="https://www.hatchwise.com/wp-content/uploads/2022/10/image-13-1024x277.png" alt="Logo">
+            <div class="header-text">Unlimited TV shows and Movies</div>
+            <a href="home.html" class="button">Sign out</a>
+        </div>
+    </div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search..." id="search-input" />
+        <button class="search-btn" id="search-btn">Search</button>
+    </div>
+
+    <div class="movie-list" id="movie-list"></div>
+
+    <!-- Firebase -->
+    <script type="module" src="../assest/js/firebase_conflig.js"></script>
+
+    <!-- Thêm các file JS -->
+    <script type="module" src="../assest/js/auth.js"></script>
+    <script type="module" src="../assest/js/movies.js"></script>
+
+    <!-- Script chính -->
+    <script type="module">
+        import { addToCart } from "../assest/js/cart.js";
+        import { renderMovies } from "../assest/js/movie.js";
+        import { renderData } from "../assest/js/movies.js";
+
+        // cho phép dùng trong HTML onclick
+        window.addToCart = addToCart;
+
+        // render dữ liệu
+        renderData("movie-list");
+
+        // nếu cần render product thì dùng dòng này
+        // renderProducts("movie-list");
+    </script>
+
+</body>
+
+</html>
